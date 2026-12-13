@@ -48,7 +48,7 @@ app.get('/', (req, res) => {
       align-items: center;
       justify-content: center;
       padding: 24px;
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      background: linear-gradient(135deg, #065f46 0%, #0d9488 100%);
       color: #f8fafc;
     }
     .card {
@@ -119,7 +119,7 @@ app.get('/', (req, res) => {
       padding-top: 16px;
       border-top: 1px solid rgba(255, 255, 255, 0.12);
       font-size: 0.88rem;
-      color: #93c5fd;
+      color: #99f6e4;
       text-align: center;
     }
   </style>
@@ -152,7 +152,7 @@ app.get('/', (req, res) => {
       </div>
     </div>
 
-    <p class="footer-note">Phiên bản v1.0 - Triển khai ban đầu qua GitHub Actions CI/CD</p>
+    <p class="footer-note">Cập nhật giao diện v1.1 - Tự động triển khai qua GitHub Actions CI/CD</p>
   </main>
 
   <script>
