@@ -21,3 +21,23 @@ Dự án gồm 3 phần tích hợp trong cùng một repository:
      - **Web Service:** PHP 8.2 + Apache (tùy chỉnh từ `php:8.2-apache`, cài đặt sẵn `mysqli` và `pdo_mysql`).
      - **Database Service:** MySQL 8.0 với database `db_sinhvien`.
    - Đóng gói Web Service thành Docker Image hoàn chỉnh và phân phối công khai trên **Docker Hub**.
+
+## Đường dẫn triển khai (Phần 2 - CI/CD)
+- **Live Web App (Vercel):** https://dh52300789-opensource-final.vercel.app
+- **GitHub Actions CI/CD:** https://github.com/khangnh2005/DH52300789-OpenSource-Final/actions
+
+## Docker Hub Image & Hướng dẫn chạy kiểm thử (Phần 3)
+- **Link Docker Hub Image (Public):** https://hub.docker.com/r/khangchoigioi/opensource-final
+- **Image Tag:** `khangchoigioi/opensource-final:v1.0`
+
+### Tải image trực tiếp từ Docker Hub:
+```bash
+docker pull khangchoigioi/opensource-final:v1.0
+```
+
+### Chạy hệ thống Multi-container bằng Docker Compose:
+```bash
+cd docker-project
+docker compose up -d --build
+```
+Sau khi chạy xong, truy cập trình duyệt tại: `http://localhost:8080` (hoặc chạy thử riêng web image kèm biến môi trường `DB_HOST`, `DB_USER`, `DB_PASS`, `DB_NAME` kết nối tới MySQL 8.0).
