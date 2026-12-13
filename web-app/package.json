@@ -1,0 +1,13 @@
+{
+  "name": "dh52300789-web-app",
+  "version": "1.0.0",
+  "description": "Web application for DH52300789 Open Source Final CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
